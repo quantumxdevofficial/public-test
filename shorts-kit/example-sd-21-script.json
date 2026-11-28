@@ -1,0 +1,35 @@
+{
+  "title": "What Is Idempotency?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Stripe API docs, 'Idempotent requests' (docs.stripe.com/api/idempotent_requests): the API supports idempotency for safely retrying requests without accidentally performing the same operation twice (e.g. a network error while creating a charge); the client generates a unique idempotency key and sends it in a header; Stripe saves the status code and body of the first request for a key, and later requests with the same key return the same result",
+    "Stripe blog, 'Designing robust and predictable APIs with idempotency' (stripe.com/blog/idempotency): clients retry after network failures; idempotency keys let the server recognise a repeat and avoid a double charge",
+    "Wikipedia, 'Idempotence' (en.wikipedia.org/wiki/Idempotence): an operation is idempotent if applying it multiple times has the same effect as applying it once; example: pressing an elevator call button again does not change the outcome",
+    "Google Cloud, 'What is idempotency?' (cloud.google.com/discover/idempotency): idempotent operations can be safely retried",
+    "'Usually not' is deliberate: double-charge protection depends on the app and payment provider using idempotency keys"
+  ],
+  "lines": [
+    { "text": "Ever tapped Pay, and the app just froze?", "caps": "EVER *TAPPED | *PAY | AND THE *APP | JUST *FROZE?" },
+    { "text": "So you tapped it again.", "caps": "SO YOU *TAPPED | IT *AGAIN" },
+    { "text": "Did you just pay twice?", "caps": "DID YOU *JUST | PAY *TWICE?" },
+    { "text": "Usually not, thanks to eye-dem-potency.", "caps": "*USUALLY NOT | THANKS TO *IDEMPOTENCY" },
+    { "text": "Think of an elevator button.", "caps": "*THINK OF | AN *ELEVATOR BUTTON" },
+    { "text": "Press it once, or press it ten times,", "caps": "PRESS IT *ONCE | OR *PRESS IT | *TEN TIMES" },
+    { "text": "and still, just one elevator comes.", "caps": "AND *STILL | JUST *ONE | ELEVATOR *COMES" },
+    { "text": "Repeating it changes nothing.", "caps": "*REPEATING IT | CHANGES *NOTHING" },
+    { "text": "Payments work the same way.", "caps": "*PAYMENTS | WORK THE *SAME WAY" },
+    { "text": "Your app tags each payment with a unique key,", "caps": "YOUR APP *TAGS | EACH *PAYMENT | WITH A *UNIQUE | *KEY" },
+    { "text": "and sends that key with the request.", "caps": "AND *SENDS | THAT *KEY | WITH THE *REQUEST" },
+    { "text": "If that same key shows up twice,", "caps": "IF THAT *SAME | *KEY | SHOWS UP *TWICE" },
+    { "text": "the server says, already done, here's the result,", "caps": "THE *SERVER SAYS | *ALREADY DONE | HERE'S THE *RESULT" },
+    { "text": "instead of charging you again.", "caps": "INSTEAD OF *CHARGING | YOU *AGAIN" },
+    { "text": "That's why apps can safely retry after a glitch.", "caps": "*THAT'S WHY | APPS CAN *SAFELY | *RETRY | AFTER A *GLITCH" },
+    { "text": "So tap twice, and you still pay once.", "caps": "SO TAP *TWICE | AND YOU *STILL | PAY *ONCE" },
+    { "text": "Tomorrow: single points of failure.", "caps": "*TOMORROW | *SINGLE POINTS | OF *FAILURE" }
+  ]
+}

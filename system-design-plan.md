@@ -42,7 +42,7 @@ Rules for this series (on top of RUNBOOK.md):
 - [x] Day 18 — Monolith vs microservices (planned 2026-11-24)
 - [x] Day 19 — What is an API gateway? (planned 2026-11-25)
 - [x] Day 20 — Rate limiting: why apps say "too many requests" (planned 2026-11-26)
-- [ ] Day 21 — Idempotency: why tapping "Pay" twice doesn't charge you twice (planned 2026-11-27)
+- [x] Day 21 — Idempotency: why tapping "Pay" twice doesn't charge you twice (planned 2026-11-27)
 
 ## Week 4: Reliability and real designs
 
