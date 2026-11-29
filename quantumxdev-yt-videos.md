@@ -74,3 +74,4 @@
 | 70 | How Does Your Phone Take Bright Photos in the Dark? 🌃 #shorts | https://www.youtube.com/watch?v=bFSvKiDDsxQ | 2026-11-28 |
 | 71 | How Does Your Keyboard Know Which Key You Pressed? ⌨️ #shorts | https://www.youtube.com/watch?v=6xSsXSF_HCE | 2026-11-28 |
 | 72 | (21/30) What Is Idempotency? System Design | https://www.youtube.com/watch?v=NrQs5Ch7Mrg | 2026-11-28 |
+| 73 | Can a Computer Actually Pick a Random Number? 🎲 #shorts | https://www.youtube.com/watch?v=7wUlxOUtJnk | 2026-11-29 |

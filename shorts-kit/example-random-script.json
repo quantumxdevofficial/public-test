@@ -1,0 +1,31 @@
+{
+  "title": "Can a Computer Actually Pick a Random Number?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "Cloudflare blog 'Randomness 101: LavaRand in production' (blog.cloudflare.com/randomness-101-lavarand-in-production): computers are deterministic, same inputs give the same outputs; a CSPRNG stretches an unpredictable input into a long unpredictable stream; a camera aimed at a wall of lava lamps in the San Francisco office lobby feeds images (stored as huge numbers) in as unpredictable input",
+    "Cloudflare blog 'LavaRand in production: the nitty-gritty technical details' and 'Harnessing chaos in Cloudflare offices': the lava lamp entropy is mixed into the randomness used for encryption keys on Cloudflare's network",
+    "Wikipedia 'Pseudorandom number generator' / 'Random number generation': a PRNG produces a sequence determined entirely by its starting value, the seed; the same seed always reproduces the same sequence",
+    "Wikipedia 'Entropy (computing)' and Red Hat 'Understanding random number generators and their limitations in Linux': operating systems collect unpredictable entropy from hardware events such as the timing of keyboard presses, mouse movements and interrupts to seed their generators"
+  ],
+  "lines": [
+    { "text": "Can a computer actually pick a random number?", "caps": "CAN A *COMPUTER | ACTUALLY *PICK | A *RANDOM NUMBER?" },
+    { "text": "Not really, because computers just follow instructions,", "caps": "NOT *REALLY | BECAUSE *COMPUTERS | JUST FOLLOW *INSTRUCTIONS" },
+    { "text": "and the same steps always give the same answer.", "caps": "AND THE *SAME STEPS | ALWAYS *GIVE | THE SAME *ANSWER" },
+    { "text": "So they fake it, with a formula", "caps": "SO THEY *FAKE IT | WITH A *FORMULA" },
+    { "text": "that scrambles a starting number called a seed.", "caps": "THAT *SCRAMBLES | A STARTING *NUMBER | CALLED A *SEED" },
+    { "text": "Same seed, same random numbers, every single time.", "caps": "SAME *SEED | SAME *RANDOM NUMBERS | EVERY SINGLE *TIME" },
+    { "text": "So the trick is a seed that nobody can guess,", "caps": "SO THE *TRICK | IS A *SEED | THAT NOBODY CAN *GUESS" },
+    { "text": "like the exact timing of your mouse moves and key presses.", "caps": "LIKE THE EXACT *TIMING | OF YOUR *MOUSE MOVES | AND KEY *PRESSES" },
+    { "text": "And here's the wild part:", "caps": "AND *HERE'S | THE *WILD PART" },
+    { "text": "Cloudflare, a huge internet company,", "caps": "*CLOUDFLARE | A HUGE *INTERNET | *COMPANY" },
+    { "text": "points a camera at a wall of lava lamps,", "caps": "POINTS A *CAMERA | AT A *WALL OF | *LAVA LAMPS" },
+    { "text": "and turns those wobbly blobs into seeds for encryption.", "caps": "AND TURNS THOSE *WOBBLY | *BLOBS | INTO *SEEDS | FOR *ENCRYPTION" },
+    { "text": "So computers can't make randomness on their own.", "caps": "SO *COMPUTERS | *CAN'T MAKE | *RANDOMNESS | ON THEIR *OWN" },
+    { "text": "They borrow it from the messy real world.", "caps": "THEY *BORROW IT | FROM THE *MESSY | REAL *WORLD" }
+  ]
+}
