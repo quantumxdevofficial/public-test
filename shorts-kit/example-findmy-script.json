@@ -1,0 +1,31 @@
+{
+  "title": "How Does Find My Find a Lost Phone With No Internet?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "Apple Platform Security guide, 'Find My security' (support.apple.com/guide/security/sec6cbc80fd0): a missing device periodically broadcasts a derived public key in a Bluetooth payload; approximately every 15 minutes the public key is replaced by a new one; uses the hundreds of millions of iPad, iPhone and Mac devices in active use; Apple doesn't know who the finder is or whose device has been found; the owner gets only the encrypted location with no indication of who found it",
+    "Apple Platform Security guide, 'Using Find My to locate missing Apple devices' (support.apple.com/guide/security/sece994d0126): nearby Apple devices detect the signal, read the broadcast key, encrypt their current location with it and relay it to Apple; Apple never has the decryption key; the owner's Find My app decrypts the reports",
+    "Apple 'Find My & Privacy' (apple.com/legal/privacy/data/en/find-my): the Find My network uses end-to-end encryption so Apple cannot see the location of any offline device or reporting device; supported devices can be found even when turned off",
+    "Engadget 'How to find your iPhone even when it's off' (2026): iPhone 11 or later on iOS 15+ stays findable for about 24 hours after being switched off; Power Reserve keeps a low-power Bluetooth signal for roughly five hours after the battery dies"
+  ],
+  "lines": [
+    { "text": "How does Find My find a lost phone with no internet?", "caps": "HOW DOES *FIND MY | FIND A *LOST PHONE | WITH NO *INTERNET?" },
+    { "text": "Well, your lost phone quietly shouts over Bluetooth,", "caps": "WELL YOUR *LOST PHONE | QUIETLY *SHOUTS | OVER *BLUETOOTH" },
+    { "text": "sending out a secret code that changes every fifteen minutes.", "caps": "SENDING OUT A *SECRET CODE | THAT *CHANGES | EVERY 15 *MINUTES" },
+    { "text": "Then any Apple device walking past", "caps": "THEN ANY *APPLE DEVICE | WALKING *PAST" },
+    { "text": "hears that code and adds its own location,", "caps": "*HEARS THAT CODE | AND ADDS ITS OWN *LOCATION" },
+    { "text": "locks it up, and sends it to Apple.", "caps": "*LOCKS IT UP | AND SENDS IT TO *APPLE" },
+    { "text": "Only you have the key to unlock it,", "caps": "ONLY *YOU | HAVE THE *KEY | TO *UNLOCK IT" },
+    { "text": "so you see a dot on the map,", "caps": "SO YOU SEE A *DOT | ON THE *MAP" },
+    { "text": "but Apple can't see where it is, or who found it.", "caps": "BUT *APPLE CAN'T SEE | WHERE IT *IS | OR *WHO FOUND IT" },
+    { "text": "And here's the wild part:", "caps": "AND *HERE'S | THE *WILD PART" },
+    { "text": "hundreds of millions of Apple devices", "caps": "*HUNDREDS OF | *MILLIONS | OF APPLE *DEVICES" },
+    { "text": "are one giant search party.", "caps": "ARE ONE *GIANT | SEARCH *PARTY" },
+    { "text": "Newer iPhones even keep shouting for hours after they switch off.", "caps": "NEWER *IPHONES | EVEN KEEP *SHOUTING | FOR *HOURS | AFTER THEY *SWITCH OFF" },
+    { "text": "So your lost phone is never really alone.", "caps": "SO YOUR *LOST PHONE | IS NEVER *REALLY | *ALONE" }
+  ]
+}
