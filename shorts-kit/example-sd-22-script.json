@@ -1,0 +1,33 @@
+{
+  "title": "What Is a Single Point of Failure?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Wikipedia, 'Single point of failure' (en.wikipedia.org/wiki/Single_point_of_failure): a SPOF is a part of a system that, if it fails, will stop the entire system from working; SPOFs are undesirable where high availability is a goal; redundancy is the usual way to remove them",
+    "Loadbalancer.org blog, 'Easiest way to reduce downtime: avoiding a single point of failure' (loadbalancer.org/blog/easiest-way-to-reduce-downtime-avoiding-a-single-point-of-failure): putting several servers behind a load balancer removes the single server as a SPOF; the load balancer itself should then be deployed as a highly available pair so it is not the new SPOF",
+    "Red Hat, 'Redundancy and high availability in networks' (redhat.com/sysadmin/redundancy-HA-networks): redundancy = duplicate components so a backup takes over when one fails",
+    "AlgoMaster, 'Single point of failure' (algomaster.io/learn/system-design/single-point-of-failure-spof): a single server, database or load balancer can each be a SPOF; fix with redundancy (multiple instances / standby load balancer)"
+  ],
+  "lines": [
+    { "text": "What if one broken part could take down your whole app?", "caps": "WHAT IF *ONE | BROKEN *PART | COULD TAKE *DOWN | YOUR WHOLE *APP?" },
+    { "text": "That's called a single point of failure.", "caps": "THAT'S *CALLED | A *SINGLE POINT | OF *FAILURE" },
+    { "text": "Picture an island town with just one bridge.", "caps": "*PICTURE | AN *ISLAND TOWN | WITH JUST *ONE BRIDGE" },
+    { "text": "If that bridge closes,", "caps": "IF THAT *BRIDGE | *CLOSES" },
+    { "text": "nobody gets in or out.", "caps": "*NOBODY | GETS IN OR *OUT" },
+    { "text": "Apps have the same problem.", "caps": "*APPS HAVE | THE SAME *PROBLEM" },
+    { "text": "Run everything on one server,", "caps": "RUN *EVERYTHING | ON *ONE SERVER" },
+    { "text": "and if it crashes, everyone's locked out.", "caps": "AND IF IT *CRASHES | *EVERYONE'S | LOCKED *OUT" },
+    { "text": "The fix is redundancy, which just means a backup.", "caps": "THE *FIX IS | *REDUNDANCY | WHICH JUST *MEANS | A *BACKUP" },
+    { "text": "Build a second bridge, and traffic keeps moving.", "caps": "BUILD A *SECOND | *BRIDGE | AND *TRAFFIC | KEEPS *MOVING" },
+    { "text": "Same with servers. Run two or more,", "caps": "SAME WITH *SERVERS | RUN *TWO | OR *MORE" },
+    { "text": "and if one dies, the load balancer sends people to the rest.", "caps": "AND IF *ONE | *DIES | THE LOAD *BALANCER | SENDS *PEOPLE | TO THE *REST" },
+    { "text": "But wait, the load balancer can fail too,", "caps": "BUT *WAIT | THE LOAD *BALANCER | CAN *FAIL TOO" },
+    { "text": "so big apps give it a backup as well.", "caps": "SO *BIG APPS | GIVE IT A *BACKUP | AS *WELL" },
+    { "text": "One bridge is a risk. Two is a plan.", "caps": "ONE *BRIDGE | IS A *RISK | *TWO | IS A *PLAN" },
+    { "text": "Tomorrow: health checks and failover.", "caps": "*TOMORROW | *HEALTH CHECKS | AND *FAILOVER" }
+  ]
+}

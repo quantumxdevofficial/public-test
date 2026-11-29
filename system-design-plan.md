@@ -46,7 +46,7 @@ Rules for this series (on top of RUNBOOK.md):
 
 ## Week 4: Reliability and real designs
 
-- [ ] Day 22 — Single point of failure and redundancy (planned 2026-11-28)
+- [x] Day 22 — Single point of failure and redundancy (planned 2026-11-28)
 - [ ] Day 23 — Health checks and failover (planned 2026-11-29)
 - [ ] Day 24 — Consistent hashing (planned 2026-11-30)
 - [ ] Day 25 — Design a URL shortener (planned 2026-12-01)
