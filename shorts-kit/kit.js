@@ -484,3 +484,4 @@ export * from './random.js';
 export * from './findmy.js';
 export * from './spof.js';
 export * from './sim.js';
+export * from './fastcharge.js';

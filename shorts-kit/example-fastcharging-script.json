@@ -1,0 +1,33 @@
+{
+  "title": "How Does Fast Charging Actually Work?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "Tom's Hardware 'The USB Power Delivery (PD) Specification - everything you need to know': the device and the charger communicate with each other and establish the correct power requirements; USB began with a fixed 5V supply; PD adds 9V/12V/15V/20V (20V at 5A = 100W) and PD 3.1 adds 28V, 36V and 48V for up to 240W with an EPR cable",
+    "Digital Citizen 'USB Power Delivery explained: how devices negotiate charging speeds': source advertises its capabilities, the device requests one, the charger accepts; if they cannot agree both fall back to a safe 5V default; standard passive USB-C cables carry at most 3A and above 60W the cable needs an e-marker chip",
+    "Satechi 'Identifying USB-C E-Mark cables' (2024): cables at or below 3A need no E-Marker; above 3A a 5A cable with an E-Mark chip is required; the chip reports the cable's power capabilities",
+    "Battery University BU-409 'Charging Lithium-ion': stage 1 constant current, then a saturation charge where the current drops until full; the saturation charge takes longer; a high voltage stresses the battery and some packs warm about 5 C near full charge",
+    "Basic physics: electrical power (watts) = voltage (volts) x current (amps)"
+  ],
+  "lines": [
+    { "text": "How does fast charging fill up your phone so quickly?", "caps": "HOW DOES *FAST | *CHARGING FILL | UP YOUR *PHONE | SO *QUICKLY?" },
+    { "text": "Well, charging power is just voltage times current,", "caps": "WELL, CHARGING *POWER | IS JUST *VOLTAGE | TIMES *CURRENT" },
+    { "text": "so to charge faster, you push more of both.", "caps": "SO TO *CHARGE | *FASTER, YOU | PUSH *MORE | OF *BOTH" },
+    { "text": "But your phone and charger don't just guess.", "caps": "BUT YOUR *PHONE | AND *CHARGER | DON'T JUST *GUESS" },
+    { "text": "The moment you plug in, they chat over the cable,", "caps": "THE *MOMENT | YOU *PLUG IN | THEY *CHAT | OVER THE *CABLE" },
+    { "text": "and agree on the highest voltage your phone can safely take.", "caps": "AND *AGREE ON | THE *HIGHEST VOLTAGE | YOUR *PHONE CAN | *SAFELY TAKE" },
+    { "text": "Then an empty battery gulps power fast,", "caps": "THEN AN *EMPTY | BATTERY *GULPS | POWER *FAST" },
+    { "text": "but near full, the phone slows it right down,", "caps": "BUT NEAR *FULL | THE PHONE *SLOWS | IT RIGHT *DOWN" },
+    { "text": "because forcing in that last bit makes heat and stress,", "caps": "BECAUSE *FORCING | IN THAT *LAST BIT | MAKES *HEAT | AND *STRESS" },
+    { "text": "and that wears a battery out.", "caps": "AND THAT *WEARS | A BATTERY *OUT" },
+    { "text": "And the wild part?", "caps": "AND THE *WILD PART?" },
+    { "text": "The cables built for the most power", "caps": "THE *CABLES | *BUILT FOR THE | *MOST POWER" },
+    { "text": "hide their own tiny chip,", "caps": "HIDE THEIR *OWN | TINY *CHIP" },
+    { "text": "that tells the charger how much they can handle.", "caps": "THAT *TELLS | THE *CHARGER | HOW *MUCH | THEY CAN *HANDLE" },
+    { "text": "So fast charging only happens when everyone agrees.", "caps": "SO FAST *CHARGING | ONLY *HAPPENS | WHEN *EVERYONE | *AGREES" }
+  ]
+}
