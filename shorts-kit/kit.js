@@ -485,3 +485,6 @@ export * from './findmy.js';
 export * from './spof.js';
 export * from './sim.js';
 export * from './fastcharge.js';
+
+// Health checks + failover components (pitch, athlete, coachCap, whistle, ecgCard, statusDot, thumbIcon, pingRing)
+export * from './healthcheck.js';

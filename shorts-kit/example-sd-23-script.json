@@ -1,0 +1,35 @@
+{
+  "title": "What Are Health Checks and Failover?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "AWS Elastic Load Balancing docs, 'Health checks for Application Load Balancer target groups' (docs.aws.amazon.com/elasticloadbalancing/latest/application/target-group-health-checks.html): the load balancer periodically sends requests to each registered target to test its status; it routes requests only to healthy targets; after the unhealthy-threshold number of consecutive failed checks a target is marked unhealthy; it keeps checking unhealthy targets and resumes routing to them once they pass again",
+    "Google Cloud docs, 'Health checks overview' (cloud.google.com/load-balancing/docs/health-check-concepts): health checks probe backends on a check interval (default 5 seconds); a backend is unhealthy after N consecutive failures and healthy again after N consecutive successes",
+    "Cloudflare Learning Center, 'What is server failover?' (cloudflare.com/learning/performance/what-is-server-failover): failover is switching to a backup (standby) server when the primary fails, so users keep being served; health checks detect the failure",
+    "Wikipedia, 'Failover': failover is switching to a redundant or standby system upon the failure or abnormal termination of the previously active one"
+  ],
+  "lines": [
+    { "text": "How does an app know one of its servers just died?", "caps": "HOW DOES AN *APP | *KNOW | ONE OF ITS *SERVERS | JUST *DIED?" },
+    { "text": "It uses health checks.", "caps": "IT *USES | *HEALTH CHECKS" },
+    { "text": "Picture a coach on the sideline,", "caps": "*PICTURE | A *COACH | ON THE *SIDELINE" },
+    { "text": "asking every player, you good?", "caps": "ASKING *EVERY | *PLAYER | YOU *GOOD?" },
+    { "text": "Thumbs up? Keep playing.", "caps": "*THUMBS UP? | KEEP *PLAYING" },
+    { "text": "Load balancers do the same thing,", "caps": "LOAD *BALANCERS | DO THE *SAME | *THING" },
+    { "text": "pinging each server every few seconds,", "caps": "*PINGING | EACH *SERVER | EVERY *FEW SECONDS" },
+    { "text": "and a healthy server answers, I'm OK.", "caps": "AND A *HEALTHY | SERVER *ANSWERS | I'M *OK" },
+    { "text": "But if one misses a few checks in a row,", "caps": "BUT IF *ONE | *MISSES | A FEW *CHECKS | IN A *ROW" },
+    { "text": "it's marked unhealthy, and users stop going there.", "caps": "IT'S *MARKED | *UNHEALTHY | AND *USERS | STOP *GOING | *THERE" },
+    { "text": "If the main server dies, a backup takes over.", "caps": "IF THE *MAIN | SERVER *DIES | A *BACKUP | TAKES *OVER" },
+    { "text": "That switch is called failover,", "caps": "THAT *SWITCH | IS *CALLED | *FAILOVER" },
+    { "text": "like a substitute running on from the bench,", "caps": "LIKE A *SUBSTITUTE | *RUNNING ON | FROM THE *BENCH" },
+    { "text": "so the game never stops.", "caps": "SO THE *GAME | NEVER *STOPS" },
+    { "text": "The checks keep going, so once it recovers,", "caps": "THE *CHECKS | KEEP *GOING | SO *ONCE IT | *RECOVERS" },
+    { "text": "it's put right back in the game.", "caps": "IT'S PUT *RIGHT | *BACK | IN THE *GAME" },
+    { "text": "Check often. Swap fast.", "caps": "*CHECK OFTEN | *SWAP FAST" },
+    { "text": "Tomorrow: consistent hashing.", "caps": "*TOMORROW | *CONSISTENT | *HASHING" }
+  ]
+}
