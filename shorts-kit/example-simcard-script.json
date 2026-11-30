@@ -1,0 +1,34 @@
+{
+  "title": "What Does a SIM Card Actually Do?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "Giesecke+Devrient press release 'The SIM turns 30' (gi-de.com, 18 Nov 2021): G+D delivered the first commercial SIM card in 1991 to Finnish GSM operator Radiolinja (now Elisa), about the size of a credit card, from which the plug-in could be broken out; a SIM consists of a microprocessor chip and an operating system that provides secure access to the mobile network",
+    "GovTech Singapore 'All you ever wanted to know about the SIM card' (tech.gov.sg, 2022): first SIM developed in 1991 by Giesecke+Devrient for Radiolinja, as large as a credit card; stores subscriber information; enables the device to connect to the mobile network",
+    "'Authentication and Encryption in GSM and 3G/UMTS' (arxiv.org/abs/1204.1651): the SIM stores the IMSI and the secret authentication key Ki; the network sends a RAND challenge; the SIM computes SRES with A3 from Ki and RAND and sends it back; the network compares it with its own value and authentication succeeds if they match (Ki itself is not transmitted, only SRES)",
+    "Wikipedia 'Java Card': Java Card is widely used in SIM cards and embedded SIMs (eSIM); eSIMs are chips built into the device instead of a removable card"
+  ],
+  "lines": [
+    { "text": "What does that tiny sim card in your phone actually do?", "caps": "WHAT DOES *THAT | TINY *SIM CARD | IN YOUR *PHONE | ACTUALLY *DO?" },
+    { "text": "Well, it's actually a tiny computer,", "caps": "WELL, IT'S *ACTUALLY | A TINY *COMPUTER" },
+    { "text": "and it holds a number that says who you are,", "caps": "AND IT *HOLDS | A *NUMBER | THAT *SAYS | WHO *YOU ARE" },
+    { "text": "plus a secret key that only your carrier knows.", "caps": "PLUS A *SECRET | *KEY THAT | *ONLY YOUR | *CARRIER KNOWS" },
+    { "text": "When your phone connects,", "caps": "*WHEN YOUR | PHONE *CONNECTS" },
+    { "text": "the network sends it a random number,", "caps": "THE *NETWORK | *SENDS IT | A *RANDOM NUMBER" },
+    { "text": "the sim scrambles it with the secret key,", "caps": "THE *SIM | *SCRAMBLES IT | WITH THE *SECRET KEY" },
+    { "text": "and sends back the answer.", "caps": "AND *SENDS | BACK THE *ANSWER" },
+    { "text": "The network does the same math, and if they match,", "caps": "THE *NETWORK | DOES THE *SAME | *MATH, AND | IF THEY *MATCH" },
+    { "text": "you're in.", "caps": "YOU'RE *IN!" },
+    { "text": "Only the answer travels, never the key.", "caps": "*ONLY THE | *ANSWER TRAVELS | NEVER THE *KEY" },
+    { "text": "And the wild part?", "caps": "AND THE *WILD PART?" },
+    { "text": "The very first sim, in nineteen ninety-one,", "caps": "THE VERY *FIRST | *SIM, IN | *1991" },
+    { "text": "was the size of a credit card.", "caps": "WAS THE *SIZE | OF A *CREDIT | *CARD" },
+    { "text": "Now many phones skip the card", "caps": "NOW MANY *PHONES | *SKIP THE CARD" },
+    { "text": "and build the chip right in.", "caps": "AND *BUILD THE | CHIP RIGHT *IN" },
+    { "text": "So that little chip is your phone's passport.", "caps": "SO THAT *LITTLE | *CHIP IS | YOUR PHONE'S *PASSPORT" }
+  ]
+}

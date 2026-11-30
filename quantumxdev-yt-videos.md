@@ -77,3 +77,4 @@
 | 73 | Can a Computer Actually Pick a Random Number? 🎲 #shorts | https://www.youtube.com/watch?v=7wUlxOUtJnk | 2026-11-29 |
 | 74 | How Does Find My Find a Lost Phone With No Internet? 📍 #shorts | https://www.youtube.com/watch?v=dghgiMXO5Zw | 2026-11-29 |
 | 75 | (22/30) What Is a Single Point of Failure? System Design | https://www.youtube.com/watch?v=f10a21SfhPY | 2026-11-29 |
+| 76 | What Does a SIM Card Actually Do? 📶 #shorts | https://www.youtube.com/watch?v=dUkxrO7kiFA | 2026-11-30 |
