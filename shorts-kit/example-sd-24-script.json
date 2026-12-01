@@ -1,0 +1,34 @@
+{
+  "title": "What Is Consistent Hashing?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Wikipedia, 'Consistent hashing': with a traditional hash table (hash mod n), changing the number of slots remaps nearly all keys; with consistent hashing only about n/m keys (keys / slots) need to be remapped on average. Introduced by Karger et al. (1997); used in Akamai, Amazon Dynamo, Apache Cassandra and others",
+    "ByteByteGo, 'Design consistent hashing' (bytebytego.com/courses/system-design-interview/design-consistent-hashing): the rehashing problem of hash(key) % N when servers are added or removed; servers and keys are placed on a hash ring, a key is stored on the first server found going clockwise; adding a server only redistributes the keys between it and the previous server (anticlockwise)",
+    "Karan Pratap Singh, System Design, 'Consistent Hashing' (dev.to/karanpratapsingh/system-design-consistent-hashing-1dbl): when a node is added or removed only k/n keys need to be remapped; used by Apache Cassandra and Amazon DynamoDB for data partitioning",
+    "Apache Cassandra docs (Dynamo architecture) and Amazon DynamoDB/Dynamo paper (2007): both partition data with consistent hashing on a token ring",
+    "Arithmetic check: for keys 3,7,8,11,14,17,22,26,29,33,38,41, key % 4 equals key % 5 only for 3, 22, 41, so 9 of 12 keys move when going from 4 to 5 servers"
+  ],
+  "lines": [
+    { "text": "How does an app decide which server stores your data?", "caps": "HOW DOES AN *APP | *DECIDE | WHICH *SERVER | STORES YOUR *DATA?" },
+    { "text": "The simple trick: turn the key into a number,", "caps": "THE *SIMPLE | *TRICK | TURN THE *KEY | INTO A *NUMBER" },
+    { "text": "and divide by the number of servers.", "caps": "AND *DIVIDE | BY THE *NUMBER | OF *SERVERS" },
+    { "text": "But add just one server, and the math changes,", "caps": "BUT *ADD | JUST *ONE SERVER | AND THE *MATH | *CHANGES" },
+    { "text": "so most keys move to a new server. Chaos.", "caps": "SO *MOST KEYS | *MOVE | TO A *NEW SERVER | *CHAOS" },
+    { "text": "Consistent hashing fixes this with a ring.", "caps": "*CONSISTENT | *HASHING | *FIXES THIS | WITH A *RING" },
+    { "text": "Picture a circular bus route,", "caps": "*PICTURE | A *CIRCULAR | BUS *ROUTE" },
+    { "text": "with the servers as the bus stops.", "caps": "WITH THE *SERVERS | AS THE BUS *STOPS" },
+    { "text": "Each key lands somewhere on the ring,", "caps": "EACH *KEY | *LANDS | *SOMEWHERE | ON THE *RING" },
+    { "text": "and walks clockwise to the next stop.", "caps": "AND *WALKS | *CLOCKWISE | TO THE *NEXT STOP" },
+    { "text": "Now add a new stop.", "caps": "NOW *ADD | A *NEW STOP" },
+    { "text": "Only the keys just before it move over,", "caps": "*ONLY | THE *KEYS | JUST *BEFORE IT | *MOVE OVER" },
+    { "text": "and everyone else stays put.", "caps": "AND *EVERYONE | ELSE *STAYS PUT" },
+    { "text": "That's why Cassandra and DynamoDB use it.", "caps": "THAT'S *WHY | *CASSANDRA | AND *DYNAMODB | *USE IT" },
+    { "text": "Add a server, move a slice, not everything.", "caps": "ADD A *SERVER | MOVE A *SLICE | NOT *EVERYTHING" },
+    { "text": "Tomorrow: design a URL shortener.", "caps": "*TOMORROW | *DESIGN | A URL *SHORTENER" }
+  ]
+}

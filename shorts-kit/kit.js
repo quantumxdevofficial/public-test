@@ -490,3 +490,6 @@ export * from './fastcharge.js';
 export * from './healthcheck.js';
 export * from './battery.js';
 export * from './sms.js';
+
+// consistent hashing (ringAt, ringRoad, stopServer, keyChip, bus, modCard, sliceWedge, dbCard)
+export * from './ring.js';
