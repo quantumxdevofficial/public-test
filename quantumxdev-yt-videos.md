@@ -80,3 +80,4 @@
 | 76 | What Does a SIM Card Actually Do? 📶 #shorts | https://www.youtube.com/watch?v=dUkxrO7kiFA | 2026-11-30 |
 | 77 | How Does Fast Charging Actually Work? ⚡ #shorts | https://www.youtube.com/watch?v=qTKfQMtko5c | 2026-11-30 |
 | 78 | (23/30) What Are Health Checks and Failover? System Design | https://www.youtube.com/watch?v=Ul9MGdH2uzs | 2026-11-30 |
+| 79 | How Does Your Phone Know Its Battery Percentage? 🔋 #shorts | https://www.youtube.com/watch?v=EdI7No0Dw7o | 2026-12-01 |

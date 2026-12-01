@@ -1,0 +1,31 @@
+{
+  "title": "How Does Your Phone Know Its Battery Percentage?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "Make Tech Easier 'How phone battery percentage works' (2026): a small fuel-gauge circuit sits between the cell and the operating system; it adds up charge flowing in and out through a sense resistor (coulomb counting) and combines it with voltage and a model of the cell; voltage sags under load (processor, camera, display) and rebounds at rest; a sudden '15 percent becomes 3 percent' is the gauge correcting its estimate, not lost charge; gauges update their capacity estimate as the battery ages",
+    "Battery University BU-802c 'How low can a battery be discharged?': most mobile phones, laptops and other portable devices turn off when the Li-ion battery reaches 3.00V/cell, at which point the battery has about 5 percent capacity left; the reserve reduces stress and allows for self-discharge; a deep discharge stresses Li-ion and a pack below about 2.5V/cell may become unserviceable"
+  ],
+  "lines": [
+    { "text": "How does your phone know it has forty two percent left?", "caps": "HOW DOES YOUR *PHONE | *KNOW IT HAS | *FORTY TWO | PERCENT *LEFT?" },
+    { "text": "Well, it can't actually see inside the battery.", "caps": "WELL, IT *CAN'T | ACTUALLY *SEE | INSIDE THE *BATTERY" },
+    { "text": "A tiny fuel gauge chip", "caps": "A TINY *FUEL | GAUGE *CHIP" },
+    { "text": "counts every bit of charge going in and out,", "caps": "*COUNTS EVERY | BIT OF *CHARGE | GOING *IN | AND *OUT" },
+    { "text": "and it also checks the voltage.", "caps": "AND IT ALSO *CHECKS | THE *VOLTAGE" },
+    { "text": "But voltage is tricky.", "caps": "BUT *VOLTAGE | IS *TRICKY" },
+    { "text": "It dips when you game or film,", "caps": "IT *DIPS WHEN | YOU *GAME | OR *FILM" },
+    { "text": "and bounces back when the phone rests.", "caps": "AND *BOUNCES BACK | WHEN THE PHONE *RESTS" },
+    { "text": "That's why it can suddenly drop from fifteen to three,", "caps": "THAT'S *WHY | IT CAN *SUDDENLY | *DROP FROM | *FIFTEEN TO THREE" },
+    { "text": "the chip just fixed its guess.", "caps": "THE *CHIP | JUST *FIXED | ITS *GUESS" },
+    { "text": "Here's the twist.", "caps": "HERE'S THE *TWIST" },
+    { "text": "Zero percent isn't really empty.", "caps": "*ZERO PERCENT | ISN'T REALLY *EMPTY" },
+    { "text": "Your phone shuts down with a little charge left,", "caps": "YOUR *PHONE | *SHUTS DOWN | WITH A *LITTLE | CHARGE *LEFT" },
+    { "text": "because draining it fully would hurt the battery.", "caps": "BECAUSE *DRAINING | IT *FULLY | WOULD *HURT | THE *BATTERY" },
+    { "text": "So that forty two percent?", "caps": "SO THAT *FORTY | TWO *PERCENT?" },
+    { "text": "It's a really, really good guess.", "caps": "IT'S A *REALLY | REALLY GOOD *GUESS" }
+  ]
+}

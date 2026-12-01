@@ -488,3 +488,4 @@ export * from './fastcharge.js';
 
 // Health checks + failover components (pitch, athlete, coachCap, whistle, ecgCard, statusDot, thumbIcon, pingRing)
 export * from './healthcheck.js';
+export * from './battery.js';
