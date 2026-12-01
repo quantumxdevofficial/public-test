@@ -1,0 +1,30 @@
+{
+  "title": "Why Can a Text Only Hold 160 Characters?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "LA Times / TidBITS 'Text message limits devised by clever committee head' (2009): in 1985 German engineer Friedhelm Hillebrand sat at a typewriter in Bonn typing random sentences and questions and counting characters; nearly all were under 160; he also looked at postcards and telex messages, which were usually short",
+    "Twilio 'What is the SMS character limit?': GSM 03.38 limits a single SMS to 140 bytes = 1,120 bits = 160 7-bit characters; UCS-2 (emoji, non-Latin scripts) cuts the limit to 70 characters; longer messages are segmented (153 GSM-7 / 67 UCS-2 characters per segment plus a User Data Header) and reassembled by the phone",
+    "History.com 'First SMS text message sent' (December 3): on 3 December 1992 Neil Papworth sent 'Merry Christmas' from a computer over the Vodafone network to Richard Jarvis's phone ('Merry Christmas' = 15 characters, 145 of 160 unused)"
+  ],
+  "lines": [
+    { "text": "Why does one text only hold a hundred and sixty characters?", "caps": "WHY DOES ONE *TEXT | ONLY HOLD *160 | *CHARACTERS?" },
+    { "text": "Well, in nineteen eighty five,", "caps": "WELL, IN *1985" },
+    { "text": "German engineer Friedhelm Hillebrand sat at a typewriter", "caps": "GERMAN *ENGINEER | *FRIEDHELM | *HILLEBRAND | *SAT AT | A *TYPEWRITER" },
+    { "text": "and typed out random sentences.", "caps": "AND *TYPED | OUT RANDOM *SENTENCES" },
+    { "text": "Almost every one fit in a hundred and sixty.", "caps": "ALMOST *EVERY ONE | *FIT IN | A *160" },
+    { "text": "Postcards were short too, so that was plenty.", "caps": "*POSTCARDS | WERE *SHORT TOO | SO *THAT | WAS *PLENTY" },
+    { "text": "Each letter uses just seven bits,", "caps": "EACH *LETTER | USES *JUST | *7 BITS" },
+    { "text": "so they all squeeze into one tiny packet.", "caps": "SO THEY *ALL | *SQUEEZE INTO | ONE TINY *PACKET" },
+    { "text": "But here's the twist.", "caps": "BUT HERE'S THE *TWIST" },
+    { "text": "Add one emoji and the phone switches codes,", "caps": "ADD ONE *EMOJI | AND THE *PHONE | *SWITCHES CODES" },
+    { "text": "so the limit crashes to seventy.", "caps": "SO THE *LIMIT | *CRASHES | TO *70" },
+    { "text": "Write more, and it splits into pieces that get rejoined.", "caps": "WRITE *MORE | AND IT *SPLITS | INTO *PIECES | THAT GET *REJOINED" },
+    { "text": "And the very first text, in nineteen ninety two?", "caps": "AND THE *VERY | *FIRST TEXT | IN *1992?" },
+    { "text": "Merry Christmas. A hundred and forty five characters to spare.", "caps": "*MERRY CHRISTMAS | A *145 | *CHARACTERS | TO *SPARE" }
+  ]
+}
