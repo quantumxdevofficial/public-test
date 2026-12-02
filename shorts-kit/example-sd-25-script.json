@@ -1,0 +1,32 @@
+{
+  "title": "Design a URL Shortener",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Karan Pratap Singh, System Design, 'URL Shortener' (dev.to/karanpratapsingh/system-design-url-shortener-10i5): store a mapping from short key to original URL in a database; generate keys by Base62-encoding a unique ID; 62^7 ≈ 3.5 trillion possible 7-character keys; redirect with HTTP 301/302; read-heavy system, so cache frequently accessed URLs",
+    "Linkly, 'URL Shortener System Design: How Link Shorteners Work Under the Hood' (linklyhq.com/blog/url-shortener-system-design): lookup of the short code then 301/302 redirect; caching popular links",
+    "Exponent, 'URL shortener' system design interview (tryexponent.com/courses/system-design-interviews/url-shortener): base62 encoding, key-value mapping, read-heavy traffic, caching",
+    "Arithmetic check: 62^7 = 3,521,614,606,208 (over three trillion); Base62 alphabet = 26 lowercase + 26 uppercase letters + 10 digits; ID 1,881,506,384,674 in Base62 (0-9a-zA-Z) = x7Kp2Qa"
+  ],
+  "lines": [
+    { "text": "How does a URL shortener turn a giant link into seven characters?", "caps": "HOW DOES A *URL | *SHORTENER | TURN A *GIANT LINK | INTO *SEVEN | *CHARACTERS?" },
+    { "text": "Think of a coat check.", "caps": "THINK OF A | *COAT CHECK" },
+    { "text": "You hand over a bulky coat,", "caps": "YOU *HAND OVER | A *BULKY COAT" },
+    { "text": "and get a tiny ticket back.", "caps": "AND GET A | *TINY | *TICKET BACK" },
+    { "text": "A shortener saves your long link in a database,", "caps": "A SHORTENER *SAVES | YOUR *LONG LINK | IN A *DATABASE" },
+    { "text": "gives it an ID number,", "caps": "GIVES IT AN | *ID NUMBER" },
+    { "text": "and turns that number into a short code of letters and digits.", "caps": "AND *TURNS | THAT *NUMBER | INTO A *SHORT CODE | OF *LETTERS | AND *DIGITS" },
+    { "text": "Seven characters can make over three trillion codes.", "caps": "*SEVEN CHARACTERS | CAN MAKE OVER | *THREE TRILLION | *CODES" },
+    { "text": "When someone clicks it,", "caps": "WHEN SOMEONE | *CLICKS IT" },
+    { "text": "the server looks up the code,", "caps": "THE *SERVER | *LOOKS UP | THE *CODE" },
+    { "text": "and redirects them to the real page.", "caps": "AND *REDIRECTS THEM | TO THE *REAL PAGE" },
+    { "text": "Popular links get clicked millions of times,", "caps": "*POPULAR LINKS | GET *CLICKED | *MILLIONS | OF TIMES" },
+    { "text": "so a cache keeps them instant.", "caps": "SO A *CACHE | KEEPS THEM *INSTANT" },
+    { "text": "Big link in, tiny ticket out.", "caps": "*BIG LINK IN | *TINY TICKET OUT" },
+    { "text": "Tomorrow: design a chat app like WhatsApp.", "caps": "*TOMORROW | DESIGN A *CHAT APP | LIKE *WHATSAPP" }
+  ]
+}
