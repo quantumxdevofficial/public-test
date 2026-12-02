@@ -496,3 +496,4 @@ export * from './ring.js';
 
 // bits vs bytes: planCard, dlWindow, bitTile, byteBlock, letterTile, driveBox, pcDrive, bitStream
 export * from './bytes.js';
+export * from './jpeg.js';

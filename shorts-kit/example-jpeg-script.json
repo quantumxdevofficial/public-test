@@ -1,0 +1,31 @@
+{
+  "title": "How Does a JPEG Make Photos So Small?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "Wikipedia 'JPEG': lossy compression; JPEG typically achieves 10:1 compression with little perceptible loss in image quality; image split into 8x8 pixel blocks, each transformed with the discrete cosine transform (DCT) into frequency patterns, quantization discards high-frequency detail the eye is less sensitive to; colour (chroma) is stored at lower resolution than brightness (luma) because human vision resolves brightness detail better than colour; heavy compression shows blocking artifacts",
+    "web.dev 'Image formats: JPEG' (Google): JPEG splits images into 8x8 blocks, DCT, quantization and chroma subsampling",
+    "Microsoft DevDev blog 'How does JPEG actually work': brightness vs colour channels, 8x8 DCT, quantization throws away detail",
+    "Cloudinary 'Why JPEG is like a photocopier': generation loss, each edit and re-save of a JPEG re-compresses it and loses a little more quality",
+    "12 megapixels = 12 million pixels x 3 bytes (red, green, blue) = about 36 MB uncompressed"
+  ],
+  "lines": [
+    { "text": "A phone photo can have twelve million pixels,", "caps": "A PHONE *PHOTO | CAN HAVE *12 | *MILLION PIXELS" },
+    { "text": "so why is the file so small?", "caps": "SO *WHY | IS THE *FILE | SO *SMALL?" },
+    { "text": "Well, the JPEG cheats, very cleverly.", "caps": "WELL, THE *JPEG | *CHEATS | VERY *CLEVERLY" },
+    { "text": "It cuts the picture into tiny eight by eight squares,", "caps": "IT *CUTS | THE *PICTURE | INTO *TINY | *8 BY 8 | *SQUARES" },
+    { "text": "turns each square into simple patterns,", "caps": "TURNS EACH *SQUARE | INTO SIMPLE *PATTERNS" },
+    { "text": "and throws away the fine detail your eyes barely notice.", "caps": "AND *THROWS AWAY | THE FINE *DETAIL | YOUR *EYES | BARELY *NOTICE" },
+    { "text": "It also keeps less color than brightness,", "caps": "IT ALSO *KEEPS | LESS *COLOR | THAN *BRIGHTNESS" },
+    { "text": "because your eyes care more about light and dark.", "caps": "BECAUSE YOUR *EYES | CARE *MORE | ABOUT *LIGHT | AND *DARK" },
+    { "text": "So the file shrinks about ten times and still looks the same.", "caps": "SO THE FILE *SHRINKS | ABOUT *10 TIMES | AND STILL *LOOKS | THE *SAME" },
+    { "text": "But here's the twist.", "caps": "BUT HERE'S THE *TWIST" },
+    { "text": "Squeeze too hard and the squares start to show,", "caps": "SQUEEZE TOO *HARD | AND THE *SQUARES | START TO *SHOW" },
+    { "text": "and every edit and re-save loses a little more.", "caps": "AND EVERY *EDIT | AND *RE-SAVE | LOSES A LITTLE *MORE" },
+    { "text": "So that blurry meme isn't old, it's just been saved too many times.", "caps": "SO THAT *BLURRY | *MEME | ISN'T *OLD | IT'S BEEN *SAVED | TOO *MANY TIMES" }
+  ]
+}
