@@ -493,3 +493,6 @@ export * from './sms.js';
 
 // consistent hashing (ringAt, ringRoad, stopServer, keyChip, bus, modCard, sliceWedge, dbCard)
 export * from './ring.js';
+
+// bits vs bytes: planCard, dlWindow, bitTile, byteBlock, letterTile, driveBox, pcDrive, bitStream
+export * from './bytes.js';

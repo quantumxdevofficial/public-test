@@ -83,3 +83,4 @@
 | 79 | How Does Your Phone Know Its Battery Percentage? 🔋 #shorts | https://www.youtube.com/watch?v=EdI7No0Dw7o | 2026-12-01 |
 | 80 | Why Can a Text Only Hold 160 Characters? 💬 #shorts | https://www.youtube.com/watch?v=1iRUY4iQx0A | 2026-12-01 |
 | 81 | (24/30) What Is Consistent Hashing? System Design | https://www.youtube.com/watch?v=xW3BwfGYDYE | 2026-12-01 |
+| 82 | Why Is Your Download Slower Than Your Internet Speed? 🐢 #shorts | https://www.youtube.com/watch?v=_JJVuttkamU | 2026-12-02 |

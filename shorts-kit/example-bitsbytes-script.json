@@ -1,0 +1,30 @@
+{
+  "title": "Why Is Your Download Slower Than Your Internet Speed?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "BroadbandNow 'Mbps vs MBps: How are They Different?': internet plans are sold in megabits per second (Mbps, small b) while downloads and file sizes show megabytes per second (MBps / MB/s, big B); 1 byte = 8 bits, so divide Mbps by 8 (100 Mbps = 12.5 MB/s, before overhead)",
+    "IONOS Digital Guide 'What is Mbps (megabits per second)?' and 'What are megabytes per second (MBps)?': same 8 bits per byte conversion, lowercase b = bit, uppercase B = byte",
+    "Seagate KB 'Storage capacity measurement standards' (194563en): drive makers use decimal (1 TB = 1,000,000,000,000 bytes) while Windows reports in binary (1 GB = 1,073,741,824 bytes), so a 1 TB drive shows about 931 GB"
+  ],
+  "lines": [
+    { "text": "Your plan says a hundred, so why do downloads only show twelve?", "caps": "YOUR *PLAN | SAYS *100 | SO *WHY | DO *DOWNLOADS | ONLY SHOW *12?" },
+    { "text": "Well, nobody's stealing your speed,", "caps": "WELL, *NOBODY'S | *STEALING | YOUR *SPEED" },
+    { "text": "it's just two different units.", "caps": "IT'S JUST *TWO | DIFFERENT *UNITS" },
+    { "text": "Your plan counts in megabits, tiny ones and zeros,", "caps": "YOUR PLAN *COUNTS | IN *MEGABITS | TINY *ONES | AND *ZEROS" },
+    { "text": "but your download counts in megabytes,", "caps": "BUT YOUR *DOWNLOAD | COUNTS IN *MEGABYTES" },
+    { "text": "and one byte is eight bits glued together.", "caps": "AND ONE *BYTE | IS *8 BITS | *GLUED TOGETHER" },
+    { "text": "So divide by eight,", "caps": "SO *DIVIDE | BY *8" },
+    { "text": "and a hundred megabits is twelve and a half megabytes a second, at best.", "caps": "AND A *100 | *MEGABITS IS | *12.5 | *MEGABYTES | A SECOND, AT *BEST" },
+    { "text": "Watch the letter: small b is bits, big B is bytes.", "caps": "WATCH THE *LETTER | SMALL B IS *BITS | BIG B IS *BYTES" },
+    { "text": "But here's the twist.", "caps": "BUT HERE'S THE *TWIST" },
+    { "text": "Buy a one terabyte drive,", "caps": "BUY A *1 | *TERABYTE DRIVE" },
+    { "text": "and Windows says just nine hundred thirty one gigabytes,", "caps": "AND *WINDOWS | SAYS JUST *931 | *GIGABYTES" },
+    { "text": "because the box counts in thousands, but Windows counts in ten twenty fours.", "caps": "BECAUSE THE *BOX | COUNTS IN *THOUSANDS | BUT *WINDOWS | COUNTS IN *1024s" },
+    { "text": "So your internet was never slow, it's just counting in bits.", "caps": "SO YOUR *INTERNET | WAS NEVER *SLOW | IT'S JUST *COUNTING | IN *BITS" }
+  ]
+}
