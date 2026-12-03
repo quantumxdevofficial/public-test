@@ -88,3 +88,4 @@
 | 84 | (25/30) How Do You Design a URL Shortener? System Design | https://www.youtube.com/watch?v=KD2LTUYUqKA | 2026-12-02 |
 | 85 | How Do Passkeys Replace Passwords? 🔑 #shorts | https://www.youtube.com/watch?v=mWbJZ41KJXY | 2026-12-03 |
 | 86 | Why Does Restarting Fix Almost Everything? 🔄 #shorts | https://www.youtube.com/watch?v=PHpce57xMRg | 2026-12-03 |
+| 87 | (26/30) How Do You Design a Chat App Like WhatsApp? System Design | https://www.youtube.com/watch?v=0FrGAyBZKXM | 2026-12-03 |

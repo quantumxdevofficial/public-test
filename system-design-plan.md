@@ -50,7 +50,7 @@ Rules for this series (on top of RUNBOOK.md):
 - [x] Day 23 — Health checks and failover (planned 2026-11-29)
 - [x] Day 24 — Consistent hashing (planned 2026-11-30)
 - [x] Day 25 — Design a URL shortener (planned 2026-12-01)
-- [ ] Day 26 — Design a chat app like WhatsApp (planned 2026-12-02)
+- [x] Day 26 — Design a chat app like WhatsApp (planned 2026-12-02)
 - [ ] Day 27 — Design a news feed like Instagram (planned 2026-12-03)
 - [ ] Day 28 — Design video streaming like YouTube (planned 2026-12-04)
 - [ ] Day 29 — Design "find nearby drivers" like Uber (planned 2026-12-05)

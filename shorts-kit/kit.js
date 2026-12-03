@@ -500,3 +500,4 @@ export * from './jpeg.js';
 export * from './urlshort.js';
 export * from './passkeys.js';
 export * from './restart.js';
+export * from './chatapp.js';

@@ -1,0 +1,76 @@
+{
+  "title": "Design a Chat App Like WhatsApp",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "AlgoMaster, 'Design a Chat Application like WhatsApp' (blog.algomaster.io/p/design-a-chat-application-like-whatsapp): each client keeps a persistent, bidirectional WebSocket to a chat server; the server finds the recipient's connection and forwards the message; if the recipient is offline the message is stored/queued and a push notification is sent via FCM/APNs; sent / delivered / read receipts",
+    "WhatsApp Privacy Policy (whatsapp.com/legal/privacy-policy): messages are not typically stored on WhatsApp servers; undelivered messages are kept encrypted on the servers for up to 30 days while delivery is attempted; once delivered they are deleted from the servers",
+    "How-To Geek, 'What Do the Little Checkmarks in WhatsApp Mean?' (howtogeek.com/284629): one grey tick = sent, two grey ticks = delivered, two blue ticks = read"
+  ],
+  "lines": [
+    {
+      "text": "How would you design a chat app like WhatsApp?",
+      "caps": "HOW WOULD *YOU | DESIGN A *CHAT APP | LIKE *WHATSAPP?"
+    },
+    {
+      "text": "Think of a post office that never closes.",
+      "caps": "*THINK OF A | *POST OFFICE | THAT NEVER *CLOSES"
+    },
+    {
+      "text": "Every phone keeps an open line to the chat server,",
+      "caps": "EVERY *PHONE KEEPS | AN *OPEN LINE | TO THE CHAT *SERVER"
+    },
+    {
+      "text": "so messages flow both ways instantly.",
+      "caps": "SO MESSAGES *FLOW | *BOTH WAYS | *INSTANTLY"
+    },
+    {
+      "text": "Hit send, and your message reaches the server first.",
+      "caps": "HIT *SEND | AND YOUR *MESSAGE | REACHES THE *SERVER | *FIRST"
+    },
+    {
+      "text": "That's one grey tick.",
+      "caps": "THAT'S *ONE | GREY *TICK"
+    },
+    {
+      "text": "The server finds your friend's open line and passes it on.",
+      "caps": "THE SERVER *FINDS | YOUR *FRIEND'S | *OPEN LINE | AND *PASSES IT ON"
+    },
+    {
+      "text": "Two ticks: delivered.",
+      "caps": "*TWO TICKS | *DELIVERED"
+    },
+    {
+      "text": "But what if their app is closed?",
+      "caps": "BUT WHAT *IF | THEIR *APP | IS *CLOSED?"
+    },
+    {
+      "text": "The server holds your message in a queue,",
+      "caps": "THE SERVER *HOLDS | YOUR *MESSAGE | IN A *QUEUE"
+    },
+    {
+      "text": "and sends a push notification.",
+      "caps": "AND *SENDS A | *PUSH | *NOTIFICATION"
+    },
+    {
+      "text": "When they reconnect, it's delivered, then deleted from the server.",
+      "caps": "WHEN THEY *RECONNECT | IT'S *DELIVERED | THEN *DELETED | FROM THE *SERVER"
+    },
+    {
+      "text": "Blue ticks mean they read it.",
+      "caps": "*BLUE TICKS | MEAN THEY *READ IT"
+    },
+    {
+      "text": "Always connected, never lost.",
+      "caps": "*ALWAYS CONNECTED | NEVER *LOST"
+    },
+    {
+      "text": "Tomorrow: design a news feed like Instagram.",
+      "caps": "*TOMORROW | DESIGN A *NEWS FEED | LIKE *INSTAGRAM"
+    }
+  ]
+}
