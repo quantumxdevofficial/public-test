@@ -1,0 +1,41 @@
+{
+  "title": "Why Does Restarting Fix Almost Everything?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "How-To Geek, 'Why Does Rebooting a Computer Fix So Many Problems?' (howtogeek.com/173760): software bugs, memory leaks and stuck processes build up over time; a reboot clears memory and gives a fresh start where everything begins from a clean state",
+    "Techlicious, 'The power of restarting: why turning devices off and on fixes them' and IFLScience 'Why turning your computer off and on again actually works': RAM is wiped on restart, apps that don't release memory (memory leaks) and hung processes are cleared",
+    "FAA Airworthiness Directive 2015-09-07, Federal Register 2015-10066 (1 May 2015): a software counter internal to the Boeing 787's generator control units overflows after 248 days of continuous power, making all GCUs go into failsafe mode at once and causing loss of all AC electrical power; operators must periodically deactivate electrical power (intervals not to exceed 120 days)",
+    "Engadget, 'To keep a Boeing Dreamliner flying, reboot once every 248 days' (1 May 2015)"
+  ],
+  "lines": [
+    { "text": "Why does turning it off and on again fix almost everything?",
+      "caps": "WHY DOES *TURNING | IT *OFF | AND *ON AGAIN | FIX ALMOST *EVERYTHING?" },
+    { "text": "Well, while your phone runs, every app grabs some memory,",
+      "caps": "*WELL, WHILE | YOUR *PHONE RUNS | EVERY *APP | GRABS SOME *MEMORY" },
+    { "text": "and some apps forget to give it back.",
+      "caps": "AND SOME *APPS | *FORGET TO | GIVE IT *BACK" },
+    { "text": "That's called a memory leak.",
+      "caps": "THAT'S *CALLED | A *MEMORY LEAK" },
+    { "text": "Little glitches pile up too, like a task stuck waiting forever,",
+      "caps": "LITTLE *GLITCHES | PILE *UP TOO | LIKE A *TASK | STUCK WAITING *FOREVER" },
+    { "text": "until everything feels slow, or just freezes.",
+      "caps": "UNTIL *EVERYTHING | FEELS *SLOW | OR JUST *FREEZES" },
+    { "text": "A restart wipes the memory completely clean,",
+      "caps": "A *RESTART | *WIPES THE MEMORY | COMPLETELY *CLEAN" },
+    { "text": "so every app starts fresh from a known good state.",
+      "caps": "SO EVERY *APP | STARTS *FRESH | FROM A *KNOWN | GOOD *STATE" },
+    { "text": "The twist? In twenty fifteen, Boeing's seven eighty-seven had to be switched off regularly,",
+      "caps": "THE *TWIST? | IN *2015 | BOEING'S *787 | HAD *TO BE | SWITCHED *OFF | *REGULARLY" },
+    { "text": "because after two hundred and forty-eight days left on,",
+      "caps": "BECAUSE *AFTER | *248 DAYS | LEFT *ON" },
+    { "text": "a counter inside overflowed and could shut down every generator.",
+      "caps": "A *COUNTER | INSIDE *OVERFLOWED | AND COULD *SHUT DOWN | EVERY *GENERATOR" },
+    { "text": "So if a jet needs a restart, your phone does too.",
+      "caps": "SO IF A *JET | NEEDS A *RESTART | YOUR *PHONE | DOES *TOO" }
+  ]
+}

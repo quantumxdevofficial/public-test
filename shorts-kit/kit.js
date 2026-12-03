@@ -499,3 +499,4 @@ export * from './bytes.js';
 export * from './jpeg.js';
 export * from './urlshort.js';
 export * from './passkeys.js';
+export * from './restart.js';
