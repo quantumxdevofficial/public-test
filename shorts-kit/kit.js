@@ -498,3 +498,4 @@ export * from './ring.js';
 export * from './bytes.js';
 export * from './jpeg.js';
 export * from './urlshort.js';
+export * from './passkeys.js';

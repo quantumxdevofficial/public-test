@@ -1,0 +1,43 @@
+{
+  "title": "How Do Passkeys Replace Passwords?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.2,
+  "music": "bed",
+  "sources": [
+    "FIDO Alliance, 'How FIDO Works' (fidoalliance.org/how-fido-works): on registration the device creates a new key pair; the private key stays with the user and the public key is registered with the online service; on login the device proves possession of the private key by signing a challenge, after the user unlocks it locally (fingerprint, face, PIN); biometric data never leaves the device",
+    "MDN Web Docs, 'Passkeys' (developer.mozilla.org/en-US/docs/Web/Security/Authentication/Passkeys): the server sends a random challenge, the authenticator signs it with the private key, the server verifies the signature with the stored public key; a server breach only exposes public keys, which are useless to attackers",
+    "OWASP Passkey Security Cheat Sheet / W3C WebAuthn: each credential is scoped to a relying party ID (the site's domain) and the browser only lets that domain use it, which makes passkeys phishing-resistant: a look-alike domain cannot get a valid signature",
+    "Apple / Google passkey docs: synced passkeys are end-to-end encrypted across the user's own devices; the private key is never shared with the website"
+  ],
+  "lines": [
+    { "text": "How do you log in with no password at all?",
+      "caps": "*HOW DO YOU | *LOG IN | WITH NO *PASSWORD | AT *ALL?" },
+    { "text": "With a passkey, which is really two matching keys.",
+      "caps": "WITH A *PASSKEY | WHICH IS *REALLY | *TWO MATCHING KEYS" },
+    { "text": "The website keeps the public one, like a lock,",
+      "caps": "THE *WEBSITE KEEPS | THE *PUBLIC ONE | LIKE A *LOCK" },
+    { "text": "and your phone keeps the private key that opens it.",
+      "caps": "AND YOUR *PHONE KEEPS | THE *PRIVATE KEY | THAT *OPENS IT" },
+    { "text": "To sign in, the site sends a random challenge,",
+      "caps": "TO *SIGN IN | THE SITE *SENDS | A RANDOM *CHALLENGE" },
+    { "text": "you unlock it with your face or fingerprint,",
+      "caps": "YOU *UNLOCK IT | WITH YOUR *FACE | OR *FINGERPRINT" },
+    { "text": "and your phone signs it with the private key.",
+      "caps": "AND YOUR *PHONE | *SIGNS IT | WITH THE *PRIVATE KEY" },
+    { "text": "The site checks it, and you're in.",
+      "caps": "THE SITE *CHECKS IT | AND YOU'RE *IN" },
+    { "text": "The private key never goes to the website,",
+      "caps": "THE *PRIVATE KEY | NEVER *GOES | TO THE *WEBSITE" },
+    { "text": "so if hackers steal its data, they only get locks.",
+      "caps": "SO IF *HACKERS | STEAL ITS *DATA | THEY *ONLY | GET *LOCKS" },
+    { "text": "The twist? Each passkey is tied to the real site's address,",
+      "caps": "THE *TWIST? | EACH *PASSKEY | IS *TIED | TO THE *REAL | SITE'S *ADDRESS" },
+    { "text": "so a fake look-alike site gets nothing.",
+      "caps": "SO A *FAKE | LOOK-ALIKE *SITE | GETS *NOTHING" },
+    { "text": "No password to type means no password to steal.",
+      "caps": "NO *PASSWORD | TO *TYPE | MEANS *NO PASSWORD | TO *STEAL" }
+  ]
+}
