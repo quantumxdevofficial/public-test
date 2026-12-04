@@ -1,0 +1,69 @@
+{
+  "title": "Design a News Feed Like Instagram",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "KodeKloud Notes, 'News Feed: The Celebrity Problem' (notes.kodekloud.com/docs/System-Design-for-Interview-Prep/Fan-Out-One-Event-Many-Readers/News-Feed-The-Celebrity-Problem): fan-out on write copies a new post into each follower's precomputed feed so reads are fast; for accounts with huge followings this means massive write amplification, so a hybrid design does not push celebrity posts but fetches them at read time and merges them with the precomputed feed",
+    "DEV Community, 'Design a News Feed: Fan-out, Ranking, and the Celebrity Problem' (dev.to/gabrielanhaia/design-a-news-feed-fan-out-ranking-and-the-celebrity-problem-1j27): push vs pull vs hybrid fan-out",
+    "Instagram, 'Instagram Ranking Explained' (about.instagram.com/blog/announcements/instagram-ranking-explained): Feed is ranked by predictions of how likely you are to interact with a post (spend a few seconds on it, comment, like, share)",
+    "Instagram's most-followed accounts have hundreds of millions of followers (e.g. Cristiano Ronaldo, 600M+)"
+  ],
+  "lines": [
+    {
+      "text": "How would you design a news feed like Instagram?",
+      "caps": "HOW WOULD *YOU | *DESIGN A | *NEWS FEED | LIKE *INSTAGRAM?"
+    },
+    {
+      "text": "Your feed mixes posts from everyone you follow,",
+      "caps": "YOUR FEED *MIXES | *POSTS FROM | EVERYONE YOU *FOLLOW"
+    },
+    {
+      "text": "and checking each one when you open the app is way too slow.",
+      "caps": "AND *CHECKING | EACH *ONE | WHEN YOU *OPEN | IS *WAY | TOO *SLOW"
+    },
+    {
+      "text": "So think of a paperboy.",
+      "caps": "SO *THINK | OF A *PAPERBOY"
+    },
+    {
+      "text": "When a friend posts, a copy drops into every follower's feed,",
+      "caps": "WHEN A *FRIEND | *POSTS | A *COPY DROPS | INTO *EVERY | FOLLOWER'S *FEED"
+    },
+    {
+      "text": "so yours is ready before you even open the app.",
+      "caps": "SO *YOURS | IS *READY | BEFORE YOU *EVEN | *OPEN THE APP"
+    },
+    {
+      "text": "That's called fan-out on write.",
+      "caps": "THAT'S *CALLED | *FAN-OUT | ON *WRITE"
+    },
+    {
+      "text": "But a celebrity has hundreds of millions of followers,",
+      "caps": "BUT A *CELEBRITY | HAS *HUNDREDS | OF *MILLIONS | OF *FOLLOWERS"
+    },
+    {
+      "text": "that's way too many copies for one post!",
+      "caps": "THAT'S *WAY | *TOO MANY | *COPIES | FOR ONE *POST!"
+    },
+    {
+      "text": "So their posts get fetched only when you open your feed,",
+      "caps": "SO THEIR *POSTS | GET *FETCHED | *ONLY WHEN | YOU *OPEN | YOUR *FEED"
+    },
+    {
+      "text": "then mixed in and ranked by what you'll probably like.",
+      "caps": "THEN *MIXED IN | AND *RANKED | BY *WHAT YOU'LL | PROBABLY *LIKE"
+    },
+    {
+      "text": "Deliver the many, fetch the few.",
+      "caps": "*DELIVER THE MANY | *FETCH THE FEW"
+    },
+    {
+      "text": "Tomorrow: design video streaming like YouTube.",
+      "caps": "*TOMORROW | DESIGN *VIDEO STREAMING | LIKE *YOUTUBE"
+    }
+  ]
+}
