@@ -503,3 +503,4 @@ export * from './restart.js';
 export * from './chatapp.js';
 // (27/30) news feed: GOLD, FEED_COLS, starBadge, avatar, feedPost, newspaper, satchel, feedList, crowdDots
 export * from './newsfeed.js';
+export * from './cake.js';

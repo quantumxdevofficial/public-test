@@ -1,0 +1,31 @@
+{
+  "title": "Design Video Streaming Like YouTube",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Tubefilter, 'More Than 500 Hours Of Content Are Now Being Uploaded To YouTube Every Minute' (tubefilter.com/2019/05/07/number-hours-video-uploaded-to-youtube-per-minute): YouTube said 500+ hours of video are uploaded every minute",
+    "AWS Media Blog, 'Back to basics: HTTP video streaming' (aws.amazon.com/blogs/media/back-to-basics-http-video-streaming): adaptive streaming encodes a video at several bitrates/resolutions and splits it into short segments of a few seconds; the player picks the quality of each next segment based on the network",
+    "Wikipedia, 'Adaptive bitrate streaming': the client switches between renditions segment by segment as bandwidth changes, avoiding rebuffering",
+    "Google, 'Introduction to GGC' (support.google.com/interconnect/answer/9058809) and Wikipedia 'Google Global Cache': Google places cache servers inside internet providers' networks to serve popular content such as YouTube close to users",
+    "YouTube offers resolutions from 144p up to 4K (and 8K) for videos uploaded in high resolution"
+  ],
+  "lines": [
+    { "text": "How would you design video streaming like YouTube?", "caps": "HOW WOULD *YOU | *DESIGN | *VIDEO STREAMING | LIKE *YOUTUBE?" },
+    { "text": "People upload over five hundred hours of video every minute,", "caps": "PEOPLE *UPLOAD | OVER *500 | *HOURS OF VIDEO | EVERY *MINUTE" },
+    { "text": "and one giant video file is way too slow to send in one go.", "caps": "AND ONE *GIANT | VIDEO *FILE | IS WAY *TOO SLOW | TO *SEND | IN ONE *GO" },
+    { "text": "So think of a cake:", "caps": "SO *THINK | OF A *CAKE" },
+    { "text": "you don't eat it whole, you slice it.", "caps": "YOU DON'T *EAT | IT *WHOLE | YOU *SLICE IT" },
+    { "text": "YouTube cuts each video into chunks a few seconds long,", "caps": "YOUTUBE *CUTS | EACH *VIDEO | INTO *CHUNKS | A *FEW SECONDS | *LONG" },
+    { "text": "and makes every chunk in many sizes, from tiny to four K.", "caps": "AND MAKES *EVERY | CHUNK IN *MANY | *SIZES | FROM *TINY | TO *4K" },
+    { "text": "Copies wait on servers near you, so the trip is short.", "caps": "*COPIES WAIT | ON *SERVERS | *NEAR YOU | SO THE *TRIP | IS *SHORT" },
+    { "text": "Your player grabs chunks one by one,", "caps": "YOUR *PLAYER | *GRABS CHUNKS | ONE BY *ONE" },
+    { "text": "and if your Wi-Fi slows, the next chunk comes smaller.", "caps": "AND IF YOUR *WI-FI | *SLOWS | THE *NEXT CHUNK | COMES *SMALLER" },
+    { "text": "Blurry for a second, but it keeps playing!", "caps": "*BLURRY | FOR A *SECOND | BUT IT *KEEPS | *PLAYING!" },
+    { "text": "Slice it, size it, ship it close.", "caps": "*SLICE IT | *SIZE IT | SHIP IT *CLOSE" },
+    { "text": "Tomorrow: design find nearby drivers like Uber.", "caps": "*TOMORROW | DESIGN FIND *NEARBY | *DRIVERS | LIKE *UBER" }
+  ]
+}

@@ -90,3 +90,4 @@
 | 86 | Why Does Restarting Fix Almost Everything? 🔄 #shorts | https://www.youtube.com/watch?v=PHpce57xMRg | 2026-12-03 |
 | 87 | (26/30) How Do You Design a Chat App Like WhatsApp? System Design | https://www.youtube.com/watch?v=0FrGAyBZKXM | 2026-12-03 |
 | 88 | (27/30) How Do You Design a News Feed Like Instagram? System Design | https://www.youtube.com/watch?v=FP2UafWLSDw | 2026-12-04 |
+| 89 | (28/30) How Do You Design Video Streaming Like YouTube? System Design | https://www.youtube.com/watch?v=SFzNkrdxR6w | 2026-12-05 |
