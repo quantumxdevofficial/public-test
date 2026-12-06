@@ -1,0 +1,29 @@
+{
+  "title": "Design Find Nearby Drivers Like Uber",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Uber Engineering, 'H3: Uber's Hexagonal Hierarchical Spatial Index' (uber.com/blog/h3): Uber buckets events into hexagonal cells covering the globe; hexagons have only one distance between a cell's centre and its neighbours' centres (squares have two, triangles three); H3 is used for optimizing ride pricing and dispatch",
+    "Uber Engineering, 'Uber's Emergency Button and the Technologies Behind It' (eng.uber.com/ubers-emergency-button-and-the-technologies-behind-it): the mobile client's location worker uploads location data to location services every few seconds",
+    "H3 docs (h3geo.org): each hexagon has six neighbours; a 'k-ring' of 1 around a cell = the cell plus its six neighbours (grid disk), the standard way to search nearby cells"
+  ],
+  "lines": [
+    { "text": "How would you design find nearby drivers, like Uber?", "caps": "HOW WOULD *YOU | *DESIGN | FIND *NEARBY | *DRIVERS | LIKE *UBER?" },
+    { "text": "Every driver's phone sends its location every few seconds.", "caps": "EVERY *DRIVER'S | *PHONE | SENDS ITS *LOCATION | EVERY FEW *SECONDS" },
+    { "text": "But checking every car in town for every ride? Way too slow.", "caps": "BUT *CHECKING | EVERY *CAR | IN *TOWN | FOR EVERY *RIDE? | WAY TOO *SLOW" },
+    { "text": "It's like the post office:", "caps": "IT'S *LIKE | THE *POST OFFICE" },
+    { "text": "letters get sorted by neighborhood, not searched one by one.", "caps": "*LETTERS | GET *SORTED | BY *NEIGHBORHOOD | NOT *SEARCHED | ONE BY *ONE" },
+    { "text": "So Uber splits the map into hexagon tiles,", "caps": "SO UBER *SPLITS | THE *MAP | INTO *HEXAGON | *TILES" },
+    { "text": "and drops each driver into their tile.", "caps": "AND *DROPS | EACH *DRIVER | INTO THEIR *TILE" },
+    { "text": "Tap request, and it checks your tile,", "caps": "*TAP | *REQUEST | AND IT *CHECKS | YOUR *TILE" },
+    { "text": "plus the six tiles touching it.", "caps": "PLUS THE *SIX | *TILES | *TOUCHING IT" },
+    { "text": "Hexagons, because every neighbor sits the same distance away.", "caps": "*HEXAGONS | BECAUSE EVERY *NEIGHBOR | SITS THE *SAME | *DISTANCE AWAY" },
+    { "text": "Just a handful of cars to compare, so you match fast.", "caps": "JUST A *HANDFUL | OF *CARS | TO *COMPARE | SO YOU *MATCH | *FAST" },
+    { "text": "Split the map, sort the drivers, search next door.", "caps": "*SPLIT THE MAP | *SORT THE DRIVERS | SEARCH *NEXT DOOR" },
+    { "text": "Tomorrow, the finale: a plan for any system design question.", "caps": "*TOMORROW | THE *FINALE | A *PLAN | FOR *ANY | SYSTEM *DESIGN | *QUESTION" }
+  ]
+}
