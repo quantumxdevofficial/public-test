@@ -1,0 +1,32 @@
+{
+  "title": "How Do You Answer Any System Design Question?",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.22,
+  "music": "bed",
+  "sources": [
+    "Alex Xu, 'System Design Interview', ch. 3 'A Framework for System Design Interviews' (bytebytego.com/courses/system-design-interview/a-framework-for-system-design-interviews): a 4-step process: understand the problem and establish design scope (ask questions: features, how many users, scale); propose a high-level design (box diagrams: clients, APIs, web servers, data stores, cache, CDN, message queue); design deep dive; wrap up (identify bottlenecks, discuss trade-offs; there is no single perfect answer)",
+    "donnemartin/system-design-primer, 'How to approach a system design interview question': outline use cases, constraints and assumptions (who uses it, how many users, requests per second); high-level design; core components; scale the design: identify and address bottlenecks with load balancer, horizontal scaling, caching, database sharding; discuss trade-offs; back-of-the-envelope calculations",
+    "Arithmetic: 1,000,000 requests per day / 86,400 seconds per day = about 11.6, so roughly 12 requests per second on average"
+  ],
+  "lines": [
+    { "text": "How do you answer any system design question?", "caps": "HOW DO *YOU | *ANSWER ANY | SYSTEM *DESIGN | *QUESTION?" },
+    { "text": "It's like opening a restaurant:", "caps": "IT'S LIKE *OPENING | A *RESTAURANT" },
+    { "text": "you don't start by buying ovens.", "caps": "YOU *DON'T | START BY *BUYING | *OVENS" },
+    { "text": "Step one, ask questions:", "caps": "STEP *ONE | ASK *QUESTIONS" },
+    { "text": "what's on the menu, and how many guests?", "caps": "WHAT'S ON THE *MENU | AND HOW *MANY | *GUESTS?" },
+    { "text": "Step two, do some rough math,", "caps": "STEP *TWO | DO SOME *ROUGH | *MATH" },
+    { "text": "like how many requests hit you every second.", "caps": "LIKE HOW *MANY | *REQUESTS | HIT YOU EVERY *SECOND" },
+    { "text": "Step three, sketch the big boxes:", "caps": "STEP *THREE | *SKETCH | THE BIG *BOXES" },
+    { "text": "app, load balancer, servers, database.", "caps": "*APP | LOAD *BALANCER | *SERVERS | *DATABASE" },
+    { "text": "Step four, find what breaks first,", "caps": "STEP *FOUR | FIND WHAT *BREAKS | *FIRST" },
+    { "text": "like the kitchen at dinner rush,", "caps": "LIKE THE *KITCHEN | AT DINNER *RUSH" },
+    { "text": "and fix it with caching, sharding or queues.", "caps": "AND *FIX IT | WITH *CACHING | *SHARDING | OR *QUEUES" },
+    { "text": "There's no perfect design,", "caps": "THERE'S NO *PERFECT | *DESIGN" },
+    { "text": "only trade-offs you can explain.", "caps": "ONLY *TRADE-OFFS | YOU CAN *EXPLAIN" },
+    { "text": "Ask, estimate, sketch, fix.", "caps": "*ASK | *ESTIMATE | *SKETCH | *FIX" },
+    { "text": "That's thirty days. Now go design something.", "caps": "THAT'S *THIRTY | *DAYS | NOW GO *DESIGN | *SOMETHING" }
+  ]
+}
